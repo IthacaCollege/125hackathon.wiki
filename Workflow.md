@@ -18,7 +18,7 @@ We have created a number of Drush Aliases that make it easier to complete common
 
 ```kbox drush @ic.loc statusss``` - A quick way to test if all the aliases are working, will output the status of your local and the pantheon dev site.
 
-```kbox drush @ic.loc data-dev``` - Pulls down the dev database locally and sanitizes it.
+```kbox drush @ic.loc data-dev``` - Pulls down the dev database locally and sanitizes it. *NOTE:* Pulls down database from stage and live if you replace -dev with -stage and -live respectively.
 
 ```kbox drush @ic.loc confex``` - Disables the development modules and exports configuration, and then enables the dev modules too.
 
@@ -28,7 +28,5 @@ We have created a number of Drush Aliases that make it easier to complete common
 
 ```kbox confim-no-dev``` - Imports configuration from files, updates database and clears caches.
 
-```kbox drush @ic.loc data-stage``` - Pulls down the test database locally and sanitizes it.
-
-```kbox drush @ic.loc data-live``` - Pulls down the live database locally and sanitizes it.
+```kbox drush @ic.loc files-dev``` - Pulls down the files from dev. *NOTE:* Pulling down files from stage and live if you replace -dev with -stage and -live respectively.
 
