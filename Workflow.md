@@ -13,3 +13,22 @@ The 125th-anniversary site is [hosted on Pantheon](http://dev-125hackathon.panth
 4. Download the site by activating it in the Kalabox environment, when prompted select the option that downloads the database and files.
 
 # Drush Aliases
+
+We have created a number of Drush Aliases that make it easier to complete common development tasks. When using the drush aliases you will need to use the @ic.local alias even when working locally in the Kalabox managed folder.
+
+```kbox drush @ic.loc statusss``` - A quick way to test if all the aliases are working, will output the status of your local and the pantheon dev site.
+
+```kbox drush @ic.loc data-dev``` - Pulls down the dev database locally and sanitizes it.
+
+```kbox drush @ic.loc confex``` - Disables the development modules and exports configuration, and then enables the dev modules too.
+
+```kbox drush @ic.loc confim``` - Imports configuration from files, and enables dev modules, clears caches.
+
+```kbox drush @ic.loc rebuild``` - Runs composer install and logs in as uid1.
+
+```kbox confim-no-dev``` - Imports configuration from files, updates database and clears caches.
+
+```kbox drush @ic.loc data-stage``` - Pulls down the test database locally and sanitizes it.
+
+```kbox drush @ic.loc data-live``` - Pulls down the live database locally and sanitizes it.
+
