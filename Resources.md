@@ -6,4 +6,4 @@ Some items we may wish to use
 
 Some things we are doing
 
-- [Block - Element - Modifier syntax](http://getbem.com/introduction/)
+- [Block - Element - Modifier CSS syntax](http://getbem.com/introduction/)
