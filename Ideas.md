@@ -1,0 +1,3 @@
+Just trying to capture things for later…
+
+SEO: http://internetdevels.com/blog/drupal-8-seo-checklist-module
